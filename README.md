@@ -1,7 +1,7 @@
 ### Hi there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
 
 # 💫 About Me:
-I'm [**Walid**](https://mohamed-walid-farah.vercel.app/), an MSc Student in Artificial Intelligence, passionate about building intelligent systems and scalable data solutions. I’m passionate about deep learning and about building software that translates its concepts into real-world applications.<br><br>🧠 Core Interests: Machine Learning, Deep Learning, and Large Language Models (LLMs).<br><br>⚙️ Data Engineering: Building robust and efficient data pipelines.<br><br>💻 Backend Development: Creating performance-driven applications using Python.<br><br>🔭 Goal: Bridging the gap between complex AI models and production-ready tools.
+I'm [**Walid**](https://walid-farah.vercel.app/), an MSc Student in Artificial Intelligence, passionate about building intelligent systems and scalable data solutions. I’m passionate about deep learning and about building software that translates its concepts into real-world applications.<br><br>🧠 Core Interests: Machine Learning, Deep Learning, and Large Language Models (LLMs).<br><br>⚙️ Data Engineering: Building robust and efficient data pipelines.<br><br>💻 Backend Development: Creating performance-driven applications using Python.<br><br>🔭 Goal: Bridging the gap between complex AI models and production-ready tools.
 
 
 ## 🌐 Socials:
